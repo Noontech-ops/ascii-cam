@@ -26,9 +26,7 @@
 
   function initTheme() {
     const saved = localStorage.getItem('ascii-cam-theme');
-    if (saved) {
-      document.documentElement.setAttribute('data-theme', saved);
-    }
+    document.documentElement.setAttribute('data-theme', saved || 'dark');
   }
 
   themeToggle.addEventListener('click', () => {
